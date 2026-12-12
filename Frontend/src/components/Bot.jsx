@@ -51,7 +51,7 @@ const Bot = () => {
       {/* Floating Button */}
       <button
         onClick={() => setOpen(!open)}
-        className="fixed bottom-5 right-5 bg-gradient-to-r from-purple-500 to-indigo-600 text-white p-4 rounded-full shadow-lg hover:scale-110 transition"
+        className="fixed md:bottom-5 md:right-5 bottom-3 right-3 bg-gradient-to-r from-purple-500 to-indigo-600 text-white md:p-4 p-2 rounded-full shadow-lg hover:scale-110 transition"
       >
         {open ? <X /> : <MessageCircle />}
       </button>

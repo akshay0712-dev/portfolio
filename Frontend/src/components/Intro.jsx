@@ -38,7 +38,7 @@ const Intro = () => {
   return (
     <div
       id="Home"
-      className="flex flex-col-reverse md:flex-row min-h-[100vh] items-center justify-center gap-8 md:gap-10 px-4 mt-[6vh] md:mt-0 bg-gradient-to-r from-[#4f46e5] to-[#7c3aed] my-6"
+      className="flex flex-col-reverse md:flex-row min-h-[100vh] items-center justify-center gap-8 md:gap-10 px-4 pt-[6vh] md:mt-0 bg-gradient-to-r from-[#4f46e5] to-[#7c3aed] py-6"
     >
       {/* Image Section */}
       <div className="w-full md:w-[50%] flex justify-center items-center">
