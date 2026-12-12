@@ -10,7 +10,7 @@ import Bot from "./components/Bot";
 
 function App() {
   return (
-    <div className="selection:bg-neutral-800 selection:text-white">
+    <div className="selection:bg-neutral-800 selection:text-white max-w-[100vw] overflow-x-hidden">
       {/* ........NavBar Section........ */}
       <Navbar />
 
