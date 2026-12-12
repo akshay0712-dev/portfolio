@@ -93,7 +93,7 @@ const Intro = () => {
               </span>
             </div>
           </a>
-          <a href="https://drive.google.com/uc?export=download&id=1dL6dYhlFhcnZMo1yfISY0qViJ-DjUngX">
+          <a href="https://drive.google.com/uc?export=download&id=1TW_QQmV0mnJQGF-xFM35mbkCb8o4pB95">
             <div className="bg-[#e7963a] group text-black px-3 py-1 xl:px-5 xl:py-3 font-semibold text-sm lg:text-xl rounded-full hover:bg-white border-2 hover:border-black cursor-pointer shadow-lg transition duration-300 hover:shadow-2xl animate-pulse text-center">
               <span className="group-hover:scale-105 transition duration-300">
                 Resume
